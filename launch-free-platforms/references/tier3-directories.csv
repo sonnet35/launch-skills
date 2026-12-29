@@ -37,3 +37,4 @@ Product Hunt (Tier 1),https://www.producthunt.com,launch-platform,free,saas;ai;d
 BetaList (Tier 1),https://betalist.com,launch-platform,free queue / paid,saas;ai;consumer;mobile,See tier1/betalist.md (paid upgrade exists — see launch-paid-platforms),unverified
 Peerlist Launchpad (Tier 1),https://peerlist.io/launchpad,launch-platform,free,dev;ai;opensource;saas,See tier1/peerlist.md,unverified
 Indie Hackers (Tier 1),https://www.indiehackers.com,community,free,saas;consumer,See tier1/indiehackers.md,unverified
+RankInPublic,https://rankinpublic.xyz,launch-platform,free (zero-auth API & MCP),saas;ai;dev;consumer,"DR 55. Instant zero-auth REST API (POST /api/agent/submit) and Streamable HTTP MCP (/api/mcp). Free permanent dofollow backlink via homepage badge or social post.",2026-12-29
